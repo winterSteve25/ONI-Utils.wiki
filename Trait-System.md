@@ -12,7 +12,7 @@ If you see messages `Traits: ` and a number after that that is positive (not inc
 
 1 = Twinkletoes, +7 Initial Agility
 
-2 = Buff, +5 Initial Strength
+2 = Buff, +5 Initial Combat
 
 3 = Mole Hands, +5 Initial Mining
 
