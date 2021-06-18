@@ -14,7 +14,7 @@ If you see messages `Traits: ` and a number after that that is positive (not inc
 
 2 = Buff, +5 Initial Strength
 
-3 = Mole Hands, +5 Initial Digging
+3 = Mole Hands, +5 Initial Mining
 
 4 = Grease Monkey, +5 Initial Tinkering
 
