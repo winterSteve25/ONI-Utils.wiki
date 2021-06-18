@@ -31,3 +31,4 @@ If you see messages `Traits: ` and a number after that that is positive (not inc
 ***
 Bad traits:
 If you see messages `Traits: ` and a number after that that is negative (including 0), it means that is a bad trait, and here are the number codes:
+
