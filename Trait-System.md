@@ -1,6 +1,3 @@
-**THIS MOD IS HEAVILY INSPIRED BY THE GAME "OXYGEN NOT INCLUDED"**
-***
-
 This mod adds a trait system to all players. You get notified of what traits you have gotten every time you log into the world. Here is some info about it.
 
 You as a player will have 3 different traits in total.
