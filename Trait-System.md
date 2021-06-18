@@ -29,3 +29,5 @@ If you see messages `Traits: ` and a number after that that is positive (not inc
 9 = Night Owl, +2 All Attributes at night, positive potion buffs at night (time > 13000 && time < 23031)
 
 ***
+Bad traits:
+If you see messages `Traits: ` and a number after that that is negative (including 0), it means that is a bad trait, and here are the number codes:
