@@ -10,19 +10,19 @@ You as a player will have 3 different traits in total.
 Good traits:
 If you see messages `Traits: ` and a number after that that is positive (not including 0), it means that is a good trait, and here are the number codes:
 
-1 = Twinkletoes, +7 Athletics
+1 = Twinkletoes, +7 Initial Agility
 
-2 = Buff, +5 Strength
+2 = Buff, +5 Initial Strength
 
-3 = Mole Hands, +5 Digging
+3 = Mole Hands, +5 Initial Digging
 
-4 = Grease Monkey, +5 Tinkering
+4 = Grease Monkey, +5 Initial Tinkering
 
-5 = Quick Learner, +5 Learning
+5 = Quick Learner, +5 Initial Learning
 
-6 = Interior Decorator, +5 Creativity
+6 = Interior Decorator, +5 Initial Creativity
 
-7 = Caregiver, +5 Medicine
+7 = Caregiver, +5 Initial Medicine
 
 8 = Early Bird, +2 All Attributes in the morning, positive potion buffs in the morning (time > 23460 && time < 24000) || (time > 0 && time < 2000)
 
