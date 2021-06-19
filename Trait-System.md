@@ -24,9 +24,9 @@ If you see messages `Traits: ` and a number after that that is positive (not inc
 
 7 = Caregiver, +5 Initial Medicine
 
-8 = Early Bird, +2 All Attributes in the morning, positive potion buffs in the morning (time > 23460 && time < 24000) || (time > 0 && time < 2000)
+8 = Early Bird, positive potion buffs in the morning (time > 23460 && time < 24000) || (time > 0 && time < 2000)
 
-9 = Night Owl, +2 All Attributes at night, positive potion buffs at night (time > 13000 && time < 23031)
+9 = Night Owl, positive potion buffs at night (time > 13000 && time < 23031)
 
 ***
 Bad traits:
