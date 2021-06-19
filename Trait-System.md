@@ -33,3 +33,10 @@ Bad traits:
 If you see messages `Traits: ` and a number after that that is negative (including 0), it means that is a bad trait, and here are the number codes:
 
 0 = Neutral trait, Uncultured, will not be affected by decor level, but can not do decoration at all.
+
+-1 = Anemic, -5 Agility
+
+-2 = Noodle arms, -3 Combat
+
+-3 = Slow learner, -3 Science
+
